@@ -1,12 +1,12 @@
 {
-    "version": "0.1.10",
+    "version": "0.1.11",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ekklosaas/compagnie-cli/releases/download/v0.1.10/compagnie_0.1.10_windows_amd64.zip",
+            "url": "https://github.com/ekklosaas/compagnie-cli/releases/download/v0.1.11/compagnie_0.1.11_windows_amd64.zip",
             "bin": [
                 "compagnie.exe"
             ],
-            "hash": "48ad6dc357539d6eed72aedf24e0d559c12a4c9dd4566d6769375f7669b64229"
+            "hash": "9f1f175967a7d32207a9042b758427944b002b128a29b2922286a73571a48dfc"
         }
     },
     "homepage": "https://compagnie.ai",
